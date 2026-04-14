@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anthony & Daniel's Mobile Car Wash & Detailing</title>
+  <style>
+    :root {
+      --bg:#080808;
+      --fg:#ffffff;
+      --accent:#f5c518;
+      --muted:#cfcfcf;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height:1.4;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .hero {
+      background: linear-gradient(180deg, #111 0%, #000 100%);
+      border: 3px solid var(--accent);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 35px rgba(0,0,0,.35);
+    }
+    .pad { padding: 18px; }
+    h1 {
+      margin:0 0 6px 0;
+      font-size: clamp(28px, 6vw, 44px);
+      line-height:1.05;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 0 0 14px 0;
+      font-size: clamp(18px, 4vw, 28px);
+      text-transform: uppercase;
+    }
+    .sub {
+      display:inline-block;
+      margin: 8px 0 16px;
+      padding: 8px 12px;
+      font-weight: 700;
+      color: #000;
+      background: var(--accent);
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .price {
+      font-size: clamp(24px, 8vw, 52px);
+      font-weight: 900;
+      color: var(--accent);
+      margin: 12px 0;
+    }
+    .cta {
+      display:block;
+      text-align:center;
+      text-decoration:none;
+      margin: 16px 0 10px;
+      padding: 18px 20px;
+      font-size: 26px;
+      font-weight: 900;
+      color:#000;
+      background: var(--accent);
+      border-radius: 14px;
+    }
+    .cta.secondary {
+      background:#fff;
+      color:#000;
+    }
+    .offer {
+      margin: 18px 0;
+      padding: 16px;
+      border: 2px dashed var(--accent);
+      border-radius: 16px;
+      text-align:center;
+      font-weight: 900;
+      font-size: clamp(24px, 7vw, 48px);
+      color: var(--accent);
+    }
+    .offer small {
+      display:block;
+      font-size: clamp(16px, 4vw, 24px);
+      color:#fff;
+      margin-top: 6px;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background:#111;
+      border:1px solid #333;
+      border-radius:16px;
+      padding:14px;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0;
+    }
+    li { margin: 8px 0; }
+    .flyer {
+      width:100%;
+      display:block;
+      border-radius: 12px;
+      border:2px solid var(--accent);
+      margin-top: 16px;
+    }
+    .footer {
+      text-align:center;
+      color: var(--muted);
+      padding: 18px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="pad">
+        <h1>Anthony & Daniel's</h1>
+        <h2>Mobile Car Wash & Detailing</h2>
+        <div class="sub">We come to you - home or work</div>
+        <div class="price">Full Detail Starting at $175</div>
+        <a class="cta" href="tel:12019933361">Call Now: 1-201-993-3361</a>
+        <div class="offer">30% OFF <small>First 15 Customers</small></div>
+
+        <div class="grid">
+          <div class="card">
+            <h2 style="font-size:22px;color:#fff;">Add-On Services</h2>
+            <ul>
+              <li>Headlight Restoration - $75+</li>
+              <li>Engine Cleaning - $50+</li>
+              <li>Leather Conditioning - $40+</li>
+              <li>Stain Removal - $50+</li>
+              <li>Ceramic Coating - $300+</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2 style="font-size:22px;color:#fff;">Why Call</h2>
+            <ul>
+              <li>Mobile service at your home or workplace</li>
+              <li>Fast, reliable, professional</li>
+              <li>Serving Piscataway and surrounding areas</li>
+              <li>Call or text for availability</li>
+            </ul>
+          </div>
+        </div>
+
+        <img class="flyer" src="a_flyer_design_for_anthony_daniel_s_mobile_car_w.png" alt="Anthony and Daniel's flyer" />
+
+        <a class="cta secondary" href="tel:12019933361">Call or Text Now</a>
+      </div>
+    </div>
+    <div class="footer">Serving Piscataway and surrounding areas</div>
+  </div>
+</body>
+</html>
